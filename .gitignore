@@ -1,0 +1,15 @@
+node_modules/
+data/
+tmp/
+.env*
+!.env.example
+*.sqlite*
+*.db*
+*.log
+*.pdf
+*.xlsx
+*.key
+*.pem
+.DS_Store
+playwright-report/
+test-results/

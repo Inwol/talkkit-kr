@@ -1,0 +1,25 @@
+{
+  "name": "talkkit-kr",
+  "version": "0.1.0",
+  "description": "Self-hosted live support inbox with an embeddable chat widget",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Inwol/talkkit-kr.git"
+  },
+  "engines": {
+    "node": ">=24.12"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "demo": "node src/server.js --demo",
+    "test": "node --test test/*.test.js",
+    "test:ui": "node test/browser.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}

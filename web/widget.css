@@ -1,0 +1,24 @@
+button,
+iframe {
+  position: fixed;
+  z-index: 2147483000;
+  right: 14px;
+  bottom: 16px;
+  box-shadow: 0 10px 38px #23154532;
+  border: none;
+  border-radius: 20px;
+}
+button {
+  color: white;
+  background: #5d36a6;
+  min-width: 86px;
+  padding: 14px 20px;
+  font: bold 16px sans-serif;
+  cursor: pointer;
+}
+iframe {
+  bottom: 78px;
+  width: min(380px, calc(100vw - 28px));
+  height: min(670px, calc(100dvh - 96px));
+  background: white;
+}
